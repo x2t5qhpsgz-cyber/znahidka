@@ -1,0 +1,10 @@
+{
+  "name": "Знахідка",
+  "image": "mcr.microsoft.com/devcontainers/python:3.12",
+  "postCreateCommand": "pip install --quiet uv && uv sync --no-dev --quiet",
+  "postAttachCommand": "uv run --no-dev --quiet python run.py --no-browser",
+  "forwardPorts": [8765],
+  "portsAttributes": {
+    "8765": { "label": "Знахідка", "onAutoForward": "openBrowserOnce" }
+  }
+}
